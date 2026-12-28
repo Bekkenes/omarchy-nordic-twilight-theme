@@ -1,0 +1,8 @@
+background-color=#161C2E
+text-color=#F5F7FA
+border-color=#38C172
+border-size=2
+default-timeout=5000
+
+[urgency=critical]
+border-color=#D88C72

@@ -1,0 +1,25 @@
+* {
+    font-family: "Plus Jakarta Sans", "Inter", "JetBrainsMono Nerd Font", sans-serif;
+    font-size: 13px;
+}
+
+window#waybar {
+    background-color: alpha(#161C2E, 0.92);
+    color: #F5F7FA;
+    border-bottom: 1px solid #4E3B5C;
+}
+
+#workspaces button.active {
+    color: #161C2E;
+    background-color: #38C172;
+    border-radius: 6px;
+}
+
+#window, #clock, #battery, #network {
+    color: #F5F7FA;
+    padding: 0 10px;
+}
+
+#custom-accent {
+    color: #D88C72;
+}

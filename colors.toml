@@ -1,0 +1,36 @@
+# Nordic Twilight Digital - the palette Omarchy generates every app's colors from.
+
+mode = "dark"
+
+accent = "#38c172"
+selection = "#4e3b5c"
+muted = "#8e7a9e"
+
+background = "#161c2e"
+dark_background = "#101523"
+darker_background = "#0b0f19"
+lighter_background = "#1e263d"
+
+foreground = "#f5f7fa"
+dark_foreground = "#8e9ab3"
+light_foreground = "#b6c0d4"
+bright_foreground = "#ffffff"
+
+red = "#e06c75"
+yellow = "#e2b07a"
+orange = "#d88c72"
+green = "#38c172"
+cyan = "#64b6ac"
+blue = "#7aa2f7"
+magenta = "#8e6fa6"
+brown = "#7a4f45"
+
+bright_red = "#e5a28b"
+bright_yellow = "#ecc69a"
+bright_green = "#56d48b"
+bright_cyan = "#83cfc6"
+bright_blue = "#9dbbfa"
+bright_magenta = "#a98ec2"
+
+hyprland_active_border = "rgba(38c172ff) rgba(d88c72ff) 45deg"
+hyprland_inactive_border = "rgba(4e3b5cff)"

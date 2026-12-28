@@ -1,0 +1,29 @@
+[metadata]
+name = "Nordic Twilight Digital"
+slug = "nordic-twilight"
+version = "1.0.0"
+mode = "dark"
+author = "Bekkenes"
+
+[palette]
+bg = "#161C2E"
+surface = "#1E263D"
+surface_alt = "#4E3B5C"
+fg = "#F5F7FA"
+fg_muted = "#B6C0D4"
+primary = "#38C172"
+accent = "#D88C72"
+border_active = "#38C172"
+border_inactive = "#4E3B5C"
+error = "#E06C75"
+warning = "#D88C72"
+info = "#7AA2F7"
+
+[fonts]
+heading = "Plus Jakarta Sans"
+body = "Inter"
+mono = "JetBrainsMono Nerd Font"
+
+[wallpapers]
+default = "backgrounds/01-fjord-waterfalls.jpg"
+ultrawide_hint = "5120x1440 (32:9) / 3440x1440 (21:9) - use fill/zoom or crop for a Samsung Odyssey 49\""
