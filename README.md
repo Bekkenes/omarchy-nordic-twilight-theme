@@ -55,7 +55,7 @@ Omarchy uses these:
 - `unlock.png` and `preview-unlock.png`: the boot unlock screen, under Style > Unlock.
 - `preview.png`: the image in the theme picker. It is a rendered mockup, not a screenshot.
 
-The `alacritty/`, `foot/`, `ghostty/`, `gtk/`, `hyprland/`, `kitty/`, `mako/`, `nvim/` and `waybar/` folders are standalone configs for use outside Omarchy. Omarchy does not load them; copy what you need by hand. `theme.toml` holds the theme's metadata and is not read by Omarchy either.
+The `alacritty/`, `foot/`, `ghostty/`, `gtk/`, `hyprland/`, `kitty/`, `mako/`, `nvim/` and `waybar/` folders are standalone configs for use outside Omarchy. Omarchy does not load them; copy what you need by hand.
 
 ## Fonts
 
