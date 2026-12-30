@@ -60,3 +60,7 @@ The `alacritty/`, `foot/`, `ghostty/`, `gtk/`, `hyprland/`, `kitty/`, `mako/`, `
 ## Fonts
 
 The design uses Plus Jakarta Sans for headings, Inter for body text and JetBrainsMono Nerd Font for monospace. The theme does not install or select fonts.
+
+## License
+
+MIT, backgrounds included. See [LICENSE](LICENSE).
