@@ -1,5 +1,7 @@
 # Nordic Twilight Digital
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/nordic-twilight)
+
 A dark theme for [Omarchy](https://omarchy.org): midnight navy, twilight plum, an emerald accent and a warm peach, made to go with Norwegian landscapes at dusk.
 
 ![Preview](preview.png)
